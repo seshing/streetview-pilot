@@ -37,8 +37,4 @@ The output directory must be empty. If omitted, a timestamped directory is creat
 
 Each representative image is selected from crops that passed OpenFACADES filtering. The score weights the angle to the nearest footprint edge at 70% and distance from 15 metres at 30%. The nearest edge is only an approximation of the street-facing facade. The score does not directly measure occlusion, sharpness, or completeness.
 
-## Limitations
-
-H3 centre queries are not exhaustive and returned historical images may be incomplete. Panorama IDs are deduplicated and results outside the rectangle are excluded. The four view directions use a Street View neighbour link as a proxy for street direction. They have not been validated against road geometry or calibrated for every panorama source. The script has no automatic resume after interruption. Review image quality and inspect `metadata/queries.csv` for failures.
-
 Confirm that the image source and applicable permissions allow the intended retrieval, storage, processing, and sharing before running a project or distributing data. This repository contains code only and does not grant image rights.
