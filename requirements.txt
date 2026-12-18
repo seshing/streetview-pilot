@@ -1,0 +1,5 @@
+h3==4.5.1
+streetlevel==0.13.0
+zensvi==1.7.0
+overturemaps==2.1.2
+geopandas==1.2.1
